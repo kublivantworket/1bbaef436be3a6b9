@@ -1,0 +1,26 @@
+# Subtitles for [Toonworld4all] Dragon Ball Super Ep.87 BD 720p x265 10bit Multi Audio ESubs
+
+Language: eng
+Title: Songs & Signs (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/90d45a8d639eae90_eng_0.ass
+Filename: 90d45a8d639eae90_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Closed Captions (Dub)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8eb5065ff0ead107_eng_1.ass
+Filename: 8eb5065ff0ead107_eng_1.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: Crunchyroll Subs (RH)
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/011601f774e27aa4_eng_2.ass
+Filename: 011601f774e27aa4_eng_2.ass
+
+--------------------------------------------------------------------------------
+
